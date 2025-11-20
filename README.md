@@ -58,9 +58,9 @@ ExpenseTracker/
 ---
 
 ## 👨‍💻 Authors
-- **Ankit Mishra**  
-- **Bhuwneshwar Singh**  
-- **Niloy Kumar Mahato**  
+- [**Ankit Mishra**](https://github.com/Coder-Ankit-MCA)
+- **Bhuwneshwar Singh**
+- [**Niloy Kumar Mahato**](https://github.com/NiloyMahato) 
 
 ---
 
